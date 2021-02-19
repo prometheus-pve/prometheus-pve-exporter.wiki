@@ -1,10 +1,10 @@
-# PVE Exporter on Proxmox VE Node in a virtualenv
+# PVE Exporter on Proxmox VE Node in a venv
 
 ## Install PVE Exporter
 
-Make sure `virtualenv` is installed (i.e. `apt install virtualenv`), then prepare a new env for the PVE Exporter:
+Make sure `venv` is installed (i.e. `apt install python3-venv`), then prepare a new env for the PVE Exporter:
 
-    virtualenv /opt/prometheus-pve-exporter
+    python3 -m venv /opt/prometheus-pve-exporter
 
 Install PVE Exporter into the new env:
 
