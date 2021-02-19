@@ -1,5 +1,3 @@
-# PVE Exporter on Proxmox VE Node in a venv
-
 ## Install PVE Exporter
 
 Make sure `venv` is installed (i.e. `apt install python3-venv`), then prepare a new env for the PVE Exporter:
