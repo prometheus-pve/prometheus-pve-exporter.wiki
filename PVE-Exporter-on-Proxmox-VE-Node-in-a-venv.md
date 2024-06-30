@@ -38,7 +38,7 @@ Add a systemd unit for the PVE Exporter:
     [Service]
     Restart=always
     User=prometheus
-    ExecStart=/opt/prometheus-pve-exporter/bin/pve_exporter /etc/prometheus/pve.yml
+    ExecStart=/opt/prometheus-pve-exporter/bin/pve_exporter --config.file /etc/prometheus/pve.yml
 
     [Install]
     WantedBy=multi-user.target
