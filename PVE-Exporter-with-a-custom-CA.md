@@ -4,7 +4,9 @@ When operating PVE with certificates signed by a custom Certificate Authority (o
 
 Docker Compose snippet:
 
+```
 volumes:
   - '/etc/ssl/certs/ca-certificates.crt:/etc/ssl/certs/ca-certificates.crt:ro'
 environment:
   - REQUESTS_CA_BUNDLE=/etc/ssl/certs/ca-certificates.crt
+```
